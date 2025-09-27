@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/welcomeFragment">
+
+    <!-- Welcome -->
+    <fragment android:id="@+id/welcomeFragment"
+        android:name="com.example.appcompatactivity.WelcomeFragment"
+        tools:layout="@layout/fragment_welcome">
+        <action android:id="@+id/action_to_login"
+            app:destination="@id/loginFragment" />
+        <action android:id="@+id/action_to_register"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <!-- Auth Flow -->
+    <fragment android:id="@+id/loginFragment"
+        android:name="com.example.appcompatactivity.LoginFragment"
+        tools:layout="@layout/fragment_login">
+        <action android:id="@+id/action_login_to_dashboard"
+            app:destination="@id/dashboardFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/registerFragment"
+        android:name="com.example.appcompatactivity.RegisterFragment"
+        tools:layout="@layout/fragment_register">
+        <action android:id="@+id/action_register_to_payment"
+            app:destination="@id/paymentMethodFragment" />
+    </fragment>
+
+    <!-- Payment Flow -->
+    <fragment android:id="@+id/paymentMethodFragment"
+        android:name="com.example.appcompatactivity.PaymentMethodFragment"
+        tools:layout="@layout/fragment_payment_method">
+        <action android:id="@+id/action_payment_to_bank"
+            app:destination="@id/bankFragment" />
+        <action android:id="@+id/action_payment_to_confirm"
+            app:destination="@id/confirmPaymentFragment" />
+        <action android:id="@+id/action_payment_to_dashboard"
+            app:destination="@id/dashboardFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/bankFragment"
+        android:name="com.example.appcompatactivity.BankFragment"
+        tools:layout="@layout/fragment_bank">
+        <action android:id="@+id/action_bank_to_login"
+            app:destination="@id/bankLoginFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/bankLoginFragment"
+        android:name="com.example.appcompatactivity.BankLoginFragment"
+        tools:layout="@layout/fragment_bank_login">
+        <action android:id="@+id/action_bankLogin_to_confirm"
+            app:destination="@id/confirmPaymentFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/confirmPaymentFragment"
+        android:name="com.example.appcompatactivity.ConfirmPaymentFragment"
+        tools:layout="@layout/fragment_confirm_payment">
+        <action android:id="@+id/action_confirm_to_profile"
+            app:destination="@id/profileFragment" />
+        <action android:id="@+id/action_confirm_to_dashboard"
+            app:destination="@id/dashboardFragment" />
+    </fragment>
+
+    <!-- Main App Flow -->
+    <fragment android:id="@+id/dashboardFragment"
+        android:name="com.example.appcompatactivity.DashboardFragment"
+        tools:layout="@layout/fragment_dashboard">
+        <action android:id="@+id/action_dashboard_to_profile"
+            app:destination="@id/profileFragment" />
+        <action android:id="@+id/action_dashboard_to_history"
+            app:destination="@id/historyFragment" />
+        <action android:id="@+id/action_dashboard_to_settings"
+            app:destination="@id/settingsFragment" />
+        <action android:id="@+id/action_dashboard_to_payment"
+            app:destination="@id/paymentMethodFragment" />
+    </fragment>
+
+    <!-- Profile Flow -->
+    <fragment android:id="@+id/profileFragment"
+        android:name="com.example.appcompatactivity.ProfileFragment"
+        tools:layout="@layout/fragment_profile">
+        <action android:id="@+id/action_profile_to_edit"
+            app:destination="@id/editProfileFragment" />
+        <action android:id="@+id/action_profile_to_payment"
+            app:destination="@id/paymentMethodFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/editProfileFragment"
+        android:name="com.example.appcompatactivity.EditProfileFragment"
+        tools:layout="@layout/fragment_edit_profile">
+        <action android:id="@+id/action_edit_to_profile"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <!-- Utility Screens -->
+    <fragment android:id="@+id/historyFragment"
+        android:name="com.example.appcompatactivity.HistoryFragment"
+        tools:layout="@layout/fragment_history">
+        <action android:id="@+id/action_history_to_dashboard"
+            app:destination="@id/dashboardFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/settingsFragment"
+        android:name="com.example.appcompatactivity.SettingsFragment"
+        tools:layout="@layout/fragment_settings">
+        <action android:id="@+id/action_settings_to_dashboard"
+            app:destination="@id/dashboardFragment" />
+    </fragment>
+
+</navigation>

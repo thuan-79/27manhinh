@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="editTextPhone" type="id" />
+    <item name="btnWelcome" type="id" />
+    <item name="action_confirmPaymentFragment_to_profileFragment" type="id" />
+    <item name="action_loginFragment_to_profileFragment" type="id" />
+    <item name="action_profileFragment_to_historyFragment" type="id" />
+    <item name="action_profileFragment_to_settingsFragment" type="id" />
+    <item name="action_registerFragment_to_paymentMethodFragment" type="id" />
+    <item name="action_secondFragment_to_firstFragment" type="id" />
+    <item name="btnChooseMethod" type="id" />
+    <item name="btnConfirmMethod" type="id" />
+    <item name="btnNext" type="id" />
+    <item name="action_firstFragment_to_secondFragment" type="id" />
+    <item name="btnBack" type="id" />
+    <item name="btnDashboard" type="id" />
+    <item name="action_dashboardFragment_self" type="id" />
+    <item name="action_welcomeFragment_to_paymentFragment" type="id" />
+    <item name="action_welcomeFragment_to_profileFragment" type="id" />
+    <item name="btnGoToPayment" type="id" />
+    <item name="btnGoToProfile" type="id" />
+    <item name="btnGoToDashboard" type="id" />
+    <item name="action_registerFragment_to_paymentFragment" type="id" />
+    <item name="action_registerFragment_to_profileFragment" type="id" />
+    <item name="btnChooseBank" type="id" />
+    <item name="action_paymentMethodFragment_to_bankFragment" type="id" />
+    <item name="btnConfirmPayment" type="id" />
+    <item name="action_bankLoginFragment_to_confirmPaymentFragment" type="id" />
+    <item name="action_registerFragment_to_dashboardFragment" type="id" />
+    <item name="action_welcomeFragment_to_loginFragment" type="id" />
+    <item name="action_dashboardFragment_to_profileFragment" type="id" />
+    <item name="action_dashboardFragment_to_paymentMethodFragment" type="id" />
+    <item name="action_dashboardFragment_to_historyFragment" type="id" />
+    <item name="action_dashboardFragment_to_settingsFragment" type="id" />
+    <item name="action_profileFragment_to_editProfileFragment" type="id" />
+    <item name="action_welcomeFragment_to_registerFragment" type="id" />
+    <item name="action_loginFragment_to_dashboardFragment" type="id" />
+</resources>

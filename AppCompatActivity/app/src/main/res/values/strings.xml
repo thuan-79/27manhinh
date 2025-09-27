@@ -1,0 +1,40 @@
+<resources>
+    <!-- App Info -->
+    <string name="app_name">PaymentApp</string>
+    <string name="welcome_message">Chào mừng đến với PaymentApp</string>
+
+    <!-- Authentication -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Tạo tài khoản</string>
+    <string name="create_account">Tạo tài khoản mới</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="email">Email</string>
+    <string name="phone">Số điện thoại</string>
+    <string name="password">Mật khẩu</string>
+
+    <!-- Payment -->
+    <string name="confirm_payment">Xác nhận thanh toán ₹950</string>
+    <string name="pay_now">Thanh toán</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="save_changes">Lưu thay đổi</string>
+
+    <!-- Navigation & Settings -->
+    <string name="transaction_history">Lịch sử giao dịch</string>
+    <string name="settings">Cài đặt</string>
+    <string name="notification">Thông báo</string>
+    <string name="dark_mode">Chế độ tối</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</string>
+    <string name="action_settings">Cài đặt</string>
+
+        <string name="settings_title">Cài đặt</string>
+        <string name="enable_notifications">Bật thông báo</string>
+
+
+    <!-- Navigation Component Support -->
+    <string name="next">Tiếp theo</string>
+    <string name="back">Quay lại</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
